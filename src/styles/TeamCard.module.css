@@ -1,0 +1,115 @@
+.teamCard {
+  background: #ffffff;
+  border: 2px solid #ffcb1e; /* yellow accent */
+  border-radius: 12px;
+  padding: 0.8rem;
+  margin: 0.5rem;
+  color: #000;
+  width: 220px; /* smaller width */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 3px 8px rgba(255, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.teamCard:hover {
+  transform: translateY(-4px);
+  border-color: #ff0000;
+  box-shadow: 0 6px 15px rgba(255, 0, 0, 0.2);
+}
+
+/* Team name */
+.teamName {
+  font-size: 1.1rem;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #d60000;
+  margin-bottom: 0.4rem;
+}
+
+/* Creation date and stats */
+.teamCreated {
+  font-size: 0.8rem;
+  text-align: center;
+  color: #555;
+  margin-bottom: 0.3rem;
+}
+
+/* Grid of hero cards */
+.heroesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* tighter 2-column layout */
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+/* Each hero card */
+.heroCard {
+  background: rgba(255, 203, 30, 0.08);
+  border-radius: 8px;
+  padding: 0.3rem;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(255, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.heroCard:hover {
+  background: rgba(255, 203, 30, 0.18);
+  transform: scale(1.04);
+  box-shadow: 0 3px 6px rgba(255, 0, 0, 0.2);
+}
+
+/* Hero name */
+.heroName {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #222;
+  margin-top: 0.2rem;
+}
+
+/* Placeholder for hero image */
+.heroImagePlaceholder {
+  width: 100%;
+  height: 55px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #ffcb1e33, #ff000033);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Center the team cards in a grid layout */
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  justify-items: center;
+  padding: 1rem;
+}
+
+.deleteButton {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.deleteButton:hover {
+  background: #e60000;
+}
+.editButton {
+  background: #12b14d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.editButton:hover {
+  background: #159b46;
+}

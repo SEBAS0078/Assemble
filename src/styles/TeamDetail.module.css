@@ -1,0 +1,101 @@
+/* TeamDetail.module.css */
+
+.teamDetailContainer {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #000;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.teamHeader {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.teamName {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffd700; /* Marvel Rivals yellow */
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.teamMeta {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.heroesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 1rem;
+  justify-items: center;
+  margin-top: 1rem;
+}
+
+.heroCard {
+  background-color: #fff;
+  border: 2px solid #ffcb1e; /* yellow highlight */
+  border-radius: 12px;
+  width: 100%;
+  max-width: 120px;
+  aspect-ratio: 3 / 4;
+  text-align: center;
+  padding: 0.5rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 119, 255, 0.1);
+}
+
+.heroCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 119, 255, 0.2);
+  border-color: #ffd700;
+}
+
+.heroImage {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 0.5rem auto;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffcb1e;
+}
+
+.heroName {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 0.25rem 0;
+}
+
+.heroRole,
+.heroHealth,
+.heroRange,
+.heroCC {
+  font-size: 0.75rem;
+  margin: 0.1rem 0;
+  color: #333;
+}
+
+/* Back button styling */
+.backButton {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #0059ff;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.backButton:hover {
+  background-color: #0041c4;
+  transform: scale(1.05);
+}

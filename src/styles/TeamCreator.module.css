@@ -1,0 +1,164 @@
+/* TeamCreator.module.css */
+
+.teamCreatorContainer {
+  background-color: #ffffff;
+  padding: 5rem;
+  font-family: 'Arial', sans-serif;
+  color: #000;
+  border-radius: 20px;
+}
+
+/* Grid for hero cards */
+.heroesGrid, .selectedHeroesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+  margin: 1rem 0;
+}
+
+/* Hero cards */
+.heroCard {
+  background-color: #ffffff;
+  border: 2px solid #ffcb1e; /* Marvel Rivals yellow */
+  border-radius: 12px;
+  padding: 0.6rem;
+  text-align: center;
+  width: 100%;
+  max-width: 120px;
+  aspect-ratio: 3 / 4;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  color: #000;
+  box-shadow: 0 3px 6px rgba(0, 119, 255, 0.15);
+}
+
+/* Selected hero card */
+.heroCardSelected {
+  border-color: #ffcb1e;
+  background-color: #fff8e1;
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 119, 255, 0.25);
+}
+
+/* Text inside cards */
+.heroCard h3 {
+  font-size: clamp(0.9rem, 1vw, 1rem);
+  color: #000;
+  margin-bottom: 0.3rem;
+}
+
+.heroCard p {
+  font-size: clamp(0.7rem, 0.9vw, 0.85rem);
+  margin: 0.15rem 0;
+}
+
+/* Hover animation */
+.heroCard:hover {
+  transform: translateY(-6px);
+  border-color: #0077ff;
+  box-shadow: 0 6px 18px rgba(0, 119, 255, 0.3);
+}
+
+/* Smaller hero cards for saved teams */
+.heroCardSmall {
+  background-color: #fff;
+  border: 1.5px solid #ffcb1e;
+  border-radius: 8px;
+  padding: 0.3rem;
+  text-align: center;
+  width: 90px;
+  aspect-ratio: 3 / 4;
+  font-size: 0.7rem;
+  box-shadow: 0 2px 8px rgba(0, 119, 255, 0.1);
+}
+
+.selectedHeroesList {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Save team button */
+.teamFormButton {
+  background-color: #ffcb1e;
+  color: #000;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 3px 8px rgba(0, 119, 255, 0.2);
+}
+
+.teamFormButton:hover {
+  background-color: #0077ff;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 119, 255, 0.35);
+}
+
+/* Saved team cards */
+.teamCard {
+  border: 2px solid #ffcb1e;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+  background-color: #fff;
+  transition: box-shadow 0.3s ease, transform 0.25s ease;
+}
+
+.teamCard:hover {
+  box-shadow: 0 6px 16px rgba(0, 119, 255, 0.25);
+  transform: translateY(-4px);
+}
+
+.teamNameContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.teamNameLabel {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #0077ff;
+  text-transform: uppercase;
+}
+
+.teamNameInput {
+  background-color: #f8f8f8;
+  color: #000;
+  border: 2px solid #ffcb1e;
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+  font-size: 1rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.teamNameInput:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 10px rgba(0, 119, 255, 0.4);
+  outline: none;
+}
+
+.heroImage {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0, 119, 255, 0.15);
+}
+
+.heroCard:hover .heroImage {
+  transform: scale(1.05);
+  box-shadow: 0 5px 18px rgba(0, 119, 255, 0.3);
+}
